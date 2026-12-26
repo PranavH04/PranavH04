@@ -113,20 +113,6 @@ Worked with a Java sample application to understand Jenkins Freestyle projects a
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=PranavH04&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PranavH04&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=PranavH04&theme=tokyonight&hide_border=true" />
-
-</div>
-
 ## 📚 Currently Learning
 
 - AWS Cloud Architecture
