@@ -1,53 +1,95 @@
- <div align="center">
+# 👋 Hi, I'm Pranav Hatwar
 
-<img src="assets/banner.png" alt="Pranav Hatwar — Cloud and DevOps Engineer" width="100%">
-
-# Pranav Hatwar
-
-### Cloud & DevOps Engineer | AWS Cloud Enthusiast
+### ☁️ Cloud & DevOps Engineer | AWS Cloud Enthusiast
 
 **Computer Engineering Graduate** · Pune, Maharashtra, India
 
-[![GitHub](https://img.shields.io/badge/GitHub-PranavH04-181717?style=flat&logo=github&logoColor=white)](https://github.com/PranavH04)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranav-hatwar-4a0784278/)
-
-</div>
+<p align="center">
+  <a href="https://pranavh04.github.io/Portfolio/">
+    <img src="https://img.shields.io/badge/🌐_MY_PORTFOLIO-Visit%20Website-2563EB?style=for-the-badge" />
+  </a>
+  <a href="https://github.com/PranavH04">
+    <img src="https://img.shields.io/badge/GitHub-PranavH04-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/pranav-hatwar-4a0784278/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+</p>
 
 ---
 
-## 👨‍💻 About Me
+## 🚀 About Me
 
-I'm a Computer Engineering graduate passionate about Cloud Computing, DevOps, infrastructure automation, and continuous integration and deployment.
+I'm a Computer Engineering graduate passionate about **Cloud Computing, DevOps Engineering, Infrastructure Automation, and CI/CD**.
 
-I'm focused on building practical skills through hands-on projects and learning modern technologies used to automate, deploy, and manage applications.
+I enjoy learning by building practical projects and experimenting with modern technologies to automate application deployment, manage infrastructure, and improve development workflows.
 
 - ☁️ Exploring AWS Cloud infrastructure and services.
-- 🐳 Practicing containerization using Docker and Docker Compose.
-- ☸️ Learning Kubernetes and container orchestration.
-- ⚙️ Building CI/CD workflows using Jenkins and GitHub Actions.
-- 🔧 Exploring Infrastructure as Code using Terraform.
+- 🐳 Building containerized applications using Docker.
+- ☸️ Practicing Kubernetes and container orchestration.
+- ⚙️ Automating CI/CD pipelines using Jenkins and GitHub Actions.
+- 🔧 Learning Infrastructure as Code with Terraform.
 - 🐧 Working with Linux, networking, and system administration.
-- 🎯 Looking for entry-level Cloud Engineer / DevOps Engineer opportunities.
-- 📍 Based in Pune, Maharashtra, India.
+- 🎯 Seeking entry-level Cloud Engineer / DevOps Engineer opportunities.
+- 📍 Pune, Maharashtra, India.
+
+---
+
+## 🌐 My Portfolio Website
+
+<p align="center">
+  <a href="https://pranavh04.github.io/Portfolio/">
+    <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+</p>
+
+Visit my personal portfolio to explore:
+
+- Professional introduction and technical skills.
+- Cloud & DevOps projects.
+- Internship experience.
+- Technologies and tools I work with.
+- Contact and professional links.
+
+**Live Website:** https://pranavh04.github.io/Portfolio/
+
+---
 
 ## 💼 Internship Experience
 
-### DevOps Intern | Cluster Computing
+### DevOps Intern — Cluster Computing
 
 **January 2026 – May 2026**
 
-- Worked on DevOps tools and automation practices.
-- Practiced Docker containerization and CI/CD workflows.
-- Gained hands-on exposure to cloud and infrastructure technologies.
-- Explored deployment automation and development workflows.
+- Gained practical exposure to DevOps tools and automation practices.
+- Practiced application containerization using Docker.
+- Worked with CI/CD workflows and deployment automation.
+- Explored cloud infrastructure and Linux environments.
+- Developed practical knowledge of modern DevOps workflows.
+
+---
 
 ## 🛠️ Technical Skills
 
-<div align="center">
+### Cloud & DevOps Technologies
 
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,terraform,githubactions,linux,ubuntu,windows,python,java,bash,git,github,prometheus,grafana&theme=dark" alt="Technical Skills">
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,terraform,githubactions,linux,ubuntu" />
+</p>
 
-</div>
+### Programming & Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,bash,nodejs,express,django" />
+</p>
+
+### Tools & Monitoring
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,prometheus,grafana,mysql,vscode" />
+</p>
+
+### Technical Knowledge
 
 | Category | Technologies |
 |---|---|
@@ -62,66 +104,85 @@ I'm focused on building practical skills through hands-on projects and learning 
 | Monitoring | Prometheus, Grafana |
 | Networking | TCP/IP, DNS, HTTP/HTTPS, Load Balancing, Firewalls |
 
+---
+
 ## 🚀 Featured Projects
 
-### 1. Node.js Application with Docker & CI/CD
+### 1. Node.js Application — Docker & CI/CD Automation
 
-Developed a Node.js application and practiced application containerization and automated CI/CD workflows.
+**Technologies:** Node.js · Express.js · Docker · Docker Compose · GitHub Actions · Kubernetes
 
-**Key Highlights:**
-- Built and containerized a Node.js application using Docker.
+A containerized Node.js application demonstrating Docker-based deployment and automated CI/CD workflows.
+
+**Key Highlights**
+- Developed a Node.js application using Express.js.
+- Containerized the application using Docker.
 - Configured Docker Compose for application management.
-- Implemented GitHub Actions for automated Docker image build and push.
-- Practiced Kubernetes deployment configurations.
+- Implemented GitHub Actions to automate Docker image builds and pushes.
+- Practiced Kubernetes deployment and service configurations.
 
-**Tech Stack:** Node.js · Express.js · Docker · Docker Compose · GitHub Actions · Kubernetes
-
-**Repository:** [Node-App](https://github.com/PranavH04/Node-App)
+<p>
+  <a href="https://github.com/PranavH04/Node-App">
+    <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
 ---
 
-### 2. Django Notes Application on Kubernetes
+### 2. Django Notes Application — Kubernetes Deployment
 
-Worked with a Django Notes application and practiced containerization and deployment using Kubernetes.
+**Technologies:** Python · Django · Docker · Kubernetes · YAML · Linux
 
-**Key Highlights:**
+A Django-based Notes application used to practice containerized application deployment and Kubernetes orchestration.
+
+**Key Highlights**
 - Worked with Kubernetes Namespaces.
 - Created Deployment and Service YAML manifests.
 - Practiced container image management.
-- Explored application deployment and service exposure.
-- Practiced managing Kubernetes workloads.
+- Explored Kubernetes workload management.
+- Practiced application deployment and service exposure.
 
-**Tech Stack:** Python · Django · Docker · Kubernetes · YAML · Linux
-
-**Repository:** [django-notes-app](https://github.com/PranavH04/django-notes-app)
+<p>
+  <a href="https://github.com/PranavH04/django-notes-app">
+    <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
 ---
 
-### 3. Java Application with Jenkins CI/CD
+### 3. Java Application — Jenkins CI/CD
 
-Worked with a Java sample application to understand Jenkins Freestyle projects and automated build workflows.
+**Technologies:** Java · Jenkins · Git · GitHub · CI/CD
 
-**Key Highlights:**
-- Practiced configuring Jenkins Freestyle projects.
-- Explored Git repository integration with Jenkins.
-- Learned automated build execution.
-- Practiced fundamental CI/CD concepts.
+A Java sample application demonstrating the fundamentals of Jenkins automation and continuous integration.
 
-**Tech Stack:** Java · Jenkins · Git · GitHub · CI/CD
+**Key Highlights**
+- Configured Jenkins Freestyle projects.
+- Integrated GitHub repositories with Jenkins.
+- Practiced automated build execution.
+- Explored CI/CD pipeline fundamentals.
+- Learned Jenkins-based build automation.
 
-**Repository:** [Sample-Java-Project](https://github.com/PranavH04/Sample-Java-Project)
+<p>
+  <a href="https://github.com/PranavH04/Sample-Java-Project">
+    <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
 ---
 
 ## 📚 Currently Learning
 
-- AWS Cloud Architecture
+- AWS Cloud Architecture and Services
 - Advanced Kubernetes
 - Terraform and Infrastructure as Code
 - Jenkins CI/CD Pipelines
 - Prometheus and Grafana Monitoring
+- Linux Administration
+- Networking Fundamentals
 - System Design and Scalability
-- Linux Administration and Networking
+
+---
 
 ## 🎯 Career Interests
 
@@ -131,24 +192,10 @@ Worked with a Java sample application to understand Jenkins Freestyle projects a
 - CI/CD Automation Engineer
 - Infrastructure Engineer
 
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-PranavH04-181717?style=for-the-badge&logo=github)](https://github.com/PranavH04)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pranav_Hatwar-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/pranav-hatwar-4a0784278/)
-
-</div>
-
-📍 **Location:** Pune, Maharashtra, India
-
 ---
 
-<div align="center">
+## 🤝 Let's Connect
 
-### 💻 Building. Learning. Automating. Deploying.
+I'm always interested in connecting with professionals, developers, and recruiters in the Cloud Computing and DevOps community.
 
-**Thanks for visiting my GitHub profile!**
-
-</div>
+<p align
