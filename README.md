@@ -7,7 +7,7 @@
 **Computer Engineering graduate building toward a career in Cloud and DevOps**<br>
 📍 Pune, Maharashtra, India &nbsp;•&nbsp; 🎯 Open to entry-level Cloud / DevOps Engineer roles
 
-<a href="https://https://pranavh04.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+<a href="https://pranavh04.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/pranav-hatwar-4a0784278/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 <a href="https://github.com/PranavH04"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
